@@ -16,6 +16,7 @@ body {
     
 }
 
+/* Fixed header */
 header {
     margin: 0 7rem;
     height: 4%;
@@ -25,18 +26,22 @@ header {
     
 }
 
+/* Remove underline from links */
 a {
     text-decoration: none;
 }
 
+/* Remove bullet points */
 ul {
     list-style: none;
 }
 
+/* Home section full screen height */
 #home {
     height: 100vh;
 }
 
+/* Navigation bar */
 nav {
     display: flex;
     justify-content: space-between;
@@ -46,29 +51,34 @@ nav {
     
 }
 
+/* Logo size */
 nav .logo {
     width: 100px;
 }
 
+/* Navigation list horizontal */
 nav ul {
     display: flex;
     align-items: center;
 }
 
+/* Navigation links */
 nav ul a {
     color: rgb(54, 55, 135);
     padding: 20px;
 }
 
+/* Hover effect */
 nav ul a:hover {
     color: rgb(239, 63, 169);
 }
 
+/* Active link color */
 nav ul a:active {
     color: rgb(239, 63, 169);
 }
 
-
+/* Home content section */
 .content {
     display: flex;
     justify-content: space-between;
@@ -76,10 +86,12 @@ nav ul a:active {
     height: 70%;
 }
 
+/* Left text spacing */
 .content-text {
     margin-left: 7%;
 }
 
+/* Right image */
 .home-right {
     height: 500px;
     margin-right: 10%;
@@ -87,28 +99,33 @@ nav ul a:active {
     
 }
 
+/* Main title */
 h1 {
     font-size: 40px;
     font-weight: 900;
     margin-bottom: 10px;
 }
 
+/* Small text style */
 .small {
     font-size: small;
     color: rgb(160, 139, 139);
 }
 
+/* Bold colored text */
 .bold {
     font-size: bold;
     color: rgb(30, 30, 86);
 }
 
+/* Creative subtitle */
 .creative {
     font-size: 60%;
     margin-top: 0;
     color: rgb(160, 139, 139);
 }
 
+/* Button style */
 .btn {
     font-size: 14px;
     padding: 10px 15px;
@@ -118,25 +135,31 @@ h1 {
     color: #fff;
 }
 
+/* Button hover effect */
 .btn:hover {
     background: linear-gradient(to right,rgb(227, 15, 188), rgb(31, 31, 240) );
     color: #fff;
 }
 
+/* Social icons section */
 .social {
     margin-bottom: 3rem;
     color: #e0e0e0;
 }
 
+/* Social icons style */
 .social i {
     color: #c0c0c0;
     font-size: 25px;
     margin: 10px 0;
 }
 
+/* About section full height */
 .about {
     height: 100vh;
 }
+
+/* About layout */
 .about_me {
     display: flex;
     justify-content: space-between;
@@ -144,16 +167,20 @@ h1 {
     height: 70%;
 }
 
+
+/* About image */
 .about_img {
     height: 700px;
     width: 2000px;
     margin-left: 0;
 }
 
+/* About text content */
 .content_about {
     margin-right: 7%;
 }
 
+/* About small title */
 .about_me .content_about h5{
     font-size: small;
     color: rgb(160, 139, 139);
@@ -165,6 +192,8 @@ h1 {
 
 }
 
+
+/* About main title */
 .about_me h2 {
     font-size: 42px;
     font-weight: 700;
@@ -173,6 +202,8 @@ h1 {
     color: #05364d;
 }
 
+
+/* About paragraph */
 .about_me p {
     margin-top: 0;
     margin-bottom: 1rem;
@@ -184,6 +215,8 @@ h1 {
     unicode-bidi: isolate;
 }
 
+
+/* Download button */
 .dwn {
     font-size: 14px;
     padding: 10px 15px;
@@ -193,16 +226,22 @@ h1 {
     color: #fff;
 }
 
+
+/* Download hover */
 .dwn:hover {
     background: linear-gradient(to right,rgb(227, 15, 188), rgb(31, 31, 240) );
     color: #fff;
 }
 
+
+/* Work section */
 .work_me {
     display: block;
     margin-left: 7%;
 }
 
+
+/* Work titles */
 .work_me h5 {
     font-size: small;
     color: rgb(160, 139, 139);
@@ -211,6 +250,7 @@ h1 {
     position: relative;
     margin-bottom: 10px;
 }
+
 
 .work_me h2 {
     font-size: 42px;
@@ -221,6 +261,7 @@ h1 {
     margin-bottom: 50px;
 }
 
+/* Services section */
 .services {
     display: flex;
     justify-content: space-between;
@@ -228,11 +269,14 @@ h1 {
     
 }
 
+
+/* FontAwesome icons */
 .fa-solid {
     font-size: 80px;
     margin-bottom: 50px;
 }
 
+/* Individual services */
 .service1, .service2, .service3 {
     margin: auto;
     padding: auto;
@@ -334,6 +378,8 @@ h1 {
     background-color: violet;
 }
 
+
+/* Resume section */
 .resume {
     display: flex;
     justify-content: space-around;
@@ -343,9 +389,12 @@ h1 {
 }
 
 
+
 .resume .resume-content {
     margin-right: %;
 }
+
+/* Resume title */
 .resume .resume-content h2 {
     font-size: 30px;
     font-weight: 550;
@@ -354,18 +403,19 @@ h1 {
     margin-bottom: 20px;
 }
 
+/* Resume list */
 .resume .resume-content ol {
     list-style-type: none;
     font-size: 20px;
 }
 
-
+/* Contact section */
 .contact {
     display: flex;
     justify-content: space-around;
 }
 
-
+/* Footer */
 .footer {
     background-color: #111;
     color: white;
@@ -373,6 +423,250 @@ h1 {
     margin-left: -13%;
     margin-right: -13%;
     text-align: center;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+
+    /* Global body spacing */
+    body {
+        margin: 0 2rem;
+    }
+
+    header {
+        width: 100%;
+        margin: 0;
+    }
+
+    /* Navigation */
+    nav {
+        flex-direction: column;
+        align-items: center;
+        margin-right: 0;
+    }
+
+    nav ul {
+        flex-direction: column;
+        margin-top: 15px;
+    }
+
+    nav ul a {
+        padding: 10px;
+        display: block;
+    }
+
+    /* HOME SECTION */
+    .content {
+        flex-direction: column;   /* Stack instead of side-by-side */
+        text-align: center;
+        height: auto;
+    }
+
+    .content-text {
+        margin-left: 0;
+        margin-bottom: 30px;
+    }
+
+    .home-right {
+        height: auto;
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    /* ABOUT SECTION */
+    .about_me {
+        flex-direction: column;
+        height: auto;
+        text-align: center;
+    }
+
+    .about_img {
+        width: 100%;       /* Fix huge 2000px width */
+        height: auto;
+        margin-bottom: 30px;
+    }
+
+    .content_about {
+        margin-right: 0;
+    }
+
+    /* SERVICES */
+    .services {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .service1,
+    .service2,
+    .service3 {
+        padding: 20px;
+    }
+
+    /* RESUME */
+    .resume {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    /* CONTACT */
+    .contact {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* FOOTER */
+    .footer {
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
+
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    body {
+        margin: 0 1rem;
+    }
+
+    header {
+        width: 100%;
+        margin: 0;
+        position: static; /* Evite les bugs sur petit écran */
+    }
+
+    /* NAVIGATION */
+    nav {
+        flex-direction: column;
+        padding: 15px 0;
+    }
+
+    nav .logo {
+        width: 80px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+    }
+
+    nav ul a {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    /* HOME */
+    #home {
+        height: auto;
+        padding-top: 30px;
+    }
+
+    .content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .creative {
+        font-size: 12px;
+    }
+
+    .home-right {
+        width: 100%;
+        height: auto;
+        margin: 20px 0;
+    }
+
+    .btn {
+        font-size: 12px;
+        padding: 10px 20px;
+    }
+
+    /* ABOUT */
+    .about {
+        height: auto;
+        padding: 40px 0;
+    }
+
+    .about_me {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about_img {
+        width: 100%;
+        height: auto;
+    }
+
+    .about_me h2 {
+        font-size: 24px;
+        line-height: 30px;
+    }
+
+    /* SERVICES */
+    .services {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .fa-solid {
+        font-size: 50px;
+    }
+
+    .service1,
+    .service2,
+    .service3 {
+        padding: 15px;
+    }
+
+    .service1 h5,
+    .service2 h5,
+    .service3 h5 {
+        font-size: 18px;
+    }
+
+    .service1 p,
+    .service2 p,
+    .service3 p {
+        margin-bottom: 30px;
+        font-size: 14px;
+    }
+
+    /* RESUME */
+    .resume {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .resume .resume-content h2 {
+        font-size: 22px;
+    }
+
+    .resume .resume-content ol {
+        font-size: 16px;
+    }
+
+    /* CONTACT */
+    .contact {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    /* FOOTER */
+    .footer {
+        margin: 0;
+        font-size: 14px;
+    }
 }
 
 
